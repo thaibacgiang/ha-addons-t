@@ -3,6 +3,11 @@
 > [!NOTE]
 > If you find this addon useful, please consider giving it a ⭐ on [GitHub](https://github.com/luuquangvu/ha-addons) to support my work and help others discover it. Thank you very much! ❤️
 
+## 1.0.39 - 2026-12-29
+
+- Update version to 20261228-91e7dda
+- Cập nhật phiên bản lên 20261228-91e7dda
+
 ## 1.0.38 - 2026-12-28
 
 - Update version to 20261228-af03328
